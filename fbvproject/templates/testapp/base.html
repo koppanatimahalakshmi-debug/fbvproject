@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+body {
+    background: linear-gradient(135deg, #ff7e5f, #6a11cb);
+    height: 100vh;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    margin-top: 80px;
+    padding: 30px;
+
+
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+a {
+    color: #ffe259;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+</style>
+<body>
+<div class="container" align="center">
+    {% block body_block %}
+    {% endblock %}
+</div>
+</body>
+</html>
